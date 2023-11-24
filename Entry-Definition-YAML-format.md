@@ -1,6 +1,11 @@
 ### Overview
 AI-generated entries within a site frontend are specified via YAML files in a particular format. These YAML config files specify the applicable tags, fields, and how the values for the fields are generated. Every specification for an entry must have a root `entry` object, which holds all values. Each entry specification must also have a unique `name`, a `text-generation` section, and a set of one or more `fields`. It may also have an `image-generation` section and a list of `tag-groups`.
 
+### Top-Level Fields
+The top-level config fields of an entry definition are as follows:
+* `name`, the name of the entry type. This is required and must be unique.
+* `filename-field`, the field on the entry used to generate entry filenames. This is required.
+
 ### Text Generation Config
 The required `text-generation` section specifies one or more sets of config settings for the text generation system. Each text generation config entry can hold any and all of the following fields:
 * `generation-context`, which specifies how the context used for generation should be assembled. It, in turn, has its own set of field options:
