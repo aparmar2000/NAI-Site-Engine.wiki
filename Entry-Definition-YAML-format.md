@@ -33,9 +33,4 @@ The required `fields` section lists each field of the entry and its source with 
     * `default` - a static string value for the field.
 
 ### Tag Groups
-The optional `tag-groups` section lists the tag groups that can be applied to the entry, each of which has its own properties, such as a name and a set of valid values.
-* `group-name`, the name of the tag group. Must be unique within the entry, and tag groups with matching names across entry specifications will be considered the same tag group.
-* `short-name`, the shortened name of the tag group used in URL query parameters. Has the same requirements and implications of uniqueness as `group-name`.
-* `generation-context-prefix`, the prefix that will be used when this tag group is injected into text generation contexts. Is used as follows: `[ <generation-context-prefix>: <value>, <value> ]`. If not specified, will default to the `group-name`.
-* `max-values`, the maximum number of values from this tag group an entry can have. A value of -1 indicates no limit. If not specified, will default to 1.
-* `value-options`, the possible values for the tag group.
+The optional `tag-groups` section lists the names of the tag groups that can be applied to the entry. See the [[Tag Group YAML Format]] for more information about tag groups.
